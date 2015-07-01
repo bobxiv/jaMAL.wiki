@@ -19,7 +19,7 @@ byte[] image = ImageDataBase.GetImage(fma);// the image is in the cache so no ne
 You can save the cache so you don’t need to download again the images in other sessions of the application using the SaveCache method.
 
 ```C#
-ImageDataBase.SaveCache();
+ImageDataBase.SaveCache();// could give finish callback
 ```
 
 ***
@@ -27,5 +27,13 @@ ImageDataBase.SaveCache();
 You can load the previous saved cache with the LoadCache method.
 
 ```C#
-ImageDataBase.LoadCache();
+ImageDataBase.LoadCache();// could give finish callback
+```
+
+***
+## Clear the Cache
+You can clear the cache. Deleting the stored images and the ones in memory.
+
+```C#
+ImageDataBase.ClearCache();// could give finish callback
 ```
